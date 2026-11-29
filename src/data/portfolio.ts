@@ -1,4 +1,3 @@
-
 export const profile = {
   name: 'Anjali Agambare',
   initials: 'AJ',
@@ -29,7 +28,7 @@ export const stats = [
 ]
 
 export const aboutParagraphs = [
-  "I started my career in January 2019, cutting my teeth on large telecommunications platforms where uptime and clarity matter — provisioning portals, operations dashboards, and the internal tooling that keeps networks moving.",
+  'I started my career in January 2019, cutting my teeth on large telecommunications platforms where uptime and clarity matter — provisioning portals, operations dashboards, and the internal tooling that keeps networks moving.',
   'On 11 November 2024 I moved into banking, where I bring the same focus on reliability to customer-facing financial products: careful state handling, accessible UI, and a delivery pipeline that never surprises anyone on release day.',
   'Right now I am expanding beyond the front end by learning Microsoft Azure, so the applications I build can grow into the cloud with me.',
 ]
@@ -59,14 +58,7 @@ export const skillGroups: SkillGroup[] = [
   {
     title: 'Front-end',
     blurb: 'The daily toolkit.',
-    skills: [
-      'React.js',
-      'TypeScript',
-      'JavaScript (ES6+)',
-      'Next.js',
-      'HTML5',
-      'CSS3',
-    ],
+    skills: ['React.js', 'TypeScript', 'JavaScript (ES6+)', 'Next.js', 'HTML5', 'CSS3'],
   },
   {
     title: 'Build & delivery',
@@ -132,7 +124,7 @@ export const experience: Role[] = [
       'Maintained react applications and worked on stabilizing the codebase by refactoring , maintaining test coverage standards , adding graphana implentation to keep check on application health on Azure dashboards.',
       'Contributed to robust unit test coverage and end-to-end testing using playwright, ensuring high-quality releases and reducing post-deployment issues.',
       'Documented system architecture , operational procedures, and incident handling processes as part of transition delieverables.',
-      'Ensured code adherence to SonarQube quality standards by resolving code smells, bugs, and vulnarabilities flagged during static analysis.'
+      'Ensured code adherence to SonarQube quality standards by resolving code smells, bugs, and vulnarabilities flagged during static analysis.',
     ],
   },
   {
@@ -142,9 +134,7 @@ export const experience: Role[] = [
     domain: 'Telecommunications ,Banking, Web Development',
     summary:
       'Grew from junior developer to a core member of the web team, delivering tools used daily by operations and customer support teams. Built React + TypeScript applications that handle real-time data, complex forms, and multi-step workflows.',
-    achievements: [
-      'Delivered  ',
-    ],
+    achievements: ['Delivered  '],
   },
 ]
 
@@ -164,12 +154,12 @@ export const projects: Project[] = [
     year: '2025',
     summary:
       'Self-service portal that guides customers for the best pension plans, collects documents and submits applications with clear progress and validation.',
-    tags: ['React', 'TypeScript', 'REST APIs', 'CSS3','HTML','RTK Query', 'Redux'],
+    tags: ['React', 'TypeScript', 'REST APIs', 'CSS3', 'HTML', 'RTK Query', 'Redux'],
     highlights: [
       'Migrated frontend from VUE.js to React, improving maintainability and performance. ',
       'Added stability and performance improvements to the existing React application, including code refactoring, optimizing rendering, and maintained test coverage standards.',
-      "Developed new screens and added usre onboarding flows, including validation and error handling, with a focus on responsive design, language translation, and consumed by Azure-hosted APIs.",
-      "Documented system architecture , operational procedures, and incident handling processes as part of transition delieverables.",
+      'Developed new screens and added usre onboarding flows, including validation and error handling, with a focus on responsive design, language translation, and consumed by Azure-hosted APIs.',
+      'Documented system architecture , operational procedures, and incident handling processes as part of transition delieverables.',
       'Ensured code adherence to SonarQube quality standards by resolving code smells, bugs, and vulnarabilities flagged during static analysis.',
     ],
   },

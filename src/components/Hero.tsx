@@ -38,12 +38,7 @@ export function Hero() {
       </div>
 
       <div className="container hero__inner">
-        <motion.div
-          className="hero__copy"
-          variants={container}
-          initial="hidden"
-          animate="visible"
-        >
+        <motion.div className="hero__copy" variants={container} initial="hidden" animate="visible">
           <motion.span className="hero__status" variants={item}>
             <span className="hero__dot" aria-hidden="true" />
             {profile.location}

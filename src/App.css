@@ -91,9 +91,7 @@
   padding: 26px;
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  background:
-    linear-gradient(160deg, var(--accent-soft), transparent 55%),
-    var(--bg-elevated);
+  background: linear-gradient(160deg, var(--accent-soft), transparent 55%), var(--bg-elevated);
   box-shadow: var(--shadow-sm);
   transition:
     transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
@@ -412,8 +410,7 @@
   border-radius: var(--radius-lg);
   background:
     radial-gradient(120% 140% at 85% 0%, var(--glow-a), transparent 60%),
-    radial-gradient(120% 140% at 0% 100%, var(--glow-b), transparent 55%),
-    var(--bg-elevated);
+    radial-gradient(120% 140% at 0% 100%, var(--glow-b), transparent 55%), var(--bg-elevated);
   box-shadow: var(--shadow-md);
 }
 

@@ -108,10 +108,7 @@ export function Nav({ theme, onToggleTheme }: NavProps) {
             >
               {theme === 'light' ? (
                 <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-                  <path
-                    d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"
-                    fill="currentColor"
-                  />
+                  <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z" fill="currentColor" />
                 </svg>
               ) : (
                 <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
@@ -124,10 +121,7 @@ export function Nav({ theme, onToggleTheme }: NavProps) {
             </motion.span>
           </button>
 
-          <a
-            className="btn btn-primary btn-sm nav__cta"
-            href={`mailto:${profile.email}`}
-          >
+          <a className="btn btn-primary btn-sm nav__cta" href={`mailto:${profile.email}`}>
             Let's talk
           </a>
 
@@ -175,10 +169,7 @@ export function Nav({ theme, onToggleTheme }: NavProps) {
                 </motion.li>
               ))}
             </ul>
-            <a
-              className="btn btn-primary nav__mobileCta"
-              href={`mailto:${profile.email}`}
-            >
+            <a className="btn btn-primary nav__mobileCta" href={`mailto:${profile.email}`}>
               {profile.email}
             </a>
           </motion.div>
